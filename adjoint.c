@@ -55,28 +55,3 @@ float* adjoint(float* A, int rows, int cols)
 
     return adj;
 }
-
-int main()
-{
-    // Example usage of the adjoint function
-    float A[9] = {1, 2, 3,
-                  0, 1, 4,
-                  5, 6, 0};
-
-    float* adj = adjoint(A, 3, 3);
-    if (adj != NULL)
-    {
-        printf("Adjoint matrix:\n");
-        for (int i = 0; i < 3; i++)
-        {
-            for (int j = 0; j < 3; j++)
-            {
-                printf("%f ", adj[i * 3 + j]);
-            }
-            printf("\n");
-        }
-        free(adj); // Free the allocated memory for the adjoint matrix
-    }
-
-    return 0;
-}

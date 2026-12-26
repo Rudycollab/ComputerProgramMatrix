@@ -1,5 +1,6 @@
 #include"matrix.h"
 #include<stdio.h>
+#include<stdlib.h>
 
 float* invMatrix3x3(float* A, int rows, int cols)
 {
