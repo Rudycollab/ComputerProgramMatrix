@@ -1,5 +1,6 @@
 #include"matrix.h"
 #include<stdio.h>
+#include<stdlib.h>
 float* transpose(float* A, int rows, int cols)
 {
     if (A == NULL)
