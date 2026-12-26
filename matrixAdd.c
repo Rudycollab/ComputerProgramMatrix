@@ -1,5 +1,6 @@
 #include"matrix.h"
 #include<stdio.h>
+#include<stdlib.h>
 
 float* matrixAdd(float* A, float* B, int rows, int cols)
 {
